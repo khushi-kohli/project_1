@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LeetMetric</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Heading -->
+    <h1 class="app-title">LeetMetric</h1>
+    <p class="subtitle">Track Your Coding Journey</p>
+
+    <!-- User Input Section -->
+    <div class="usercontainer">
+      <p class="instruction">Enter your LeetCode username:</p>
+      <div class="userinputcontainer">
+        <input type="text" placeholder="Enter username here..." id="userinput">
+        <button id="searchbutton">Search</button>
+      </div>
+    </div>
+
+    <!-- Stats Section -->
+    <div id="statscontainer">
+      <div class="progress">
+        <!-- Easy -->
+        <div class="progressitem">
+          <div class="easyprogress circle">
+            <span id="easylabel"></span>
+            <p>Easy</p>
+          </div>
+        </div>
+
+        <!-- Medium -->
+        <div class="progressitem">
+          <div class="mediumprogress circle">
+            <span id="mediumlabel"></span>
+            <p>Medium</p>
+          </div>
+        </div>
+
+        <!-- Hard -->
+        <div class="progressitem">
+          <div class="hardprogress circle">
+            <span id="hardlabel"></span>
+            <p>Hard</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Card -->
+      <div class="statscard">
+        <!-- Your JS can insert user stats here -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

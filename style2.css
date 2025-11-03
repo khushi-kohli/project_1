@@ -1,0 +1,196 @@
+/* Base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #6a82fb, #fc5c7d); /* Purple → Pink gradient */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #333;
+  padding: 1rem;
+}
+
+/* Main container */
+.container {
+  background-color: #fff; /* White card */
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  gap: 1.5rem;
+  border-radius: 14px;
+  width: 70%;
+  max-width: 800px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  text-align: center;
+}
+
+/* Heading */
+h1.app-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+  color: #2c3e50;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.instruction {
+  font-size: 1rem;
+  color: #444;
+}
+
+/* User input section */
+.userinputcontainer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+#userinput {
+  flex: 1;
+  padding: 0.8em;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+}
+
+#userinput:focus {
+  border-color: #3498db;
+}
+
+#searchbutton {
+  padding: 0.8em 1.5em;
+  border-radius: 8px;
+  border: none;
+  background-color: #3498db;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#searchbutton:hover:enabled {
+  background-color: #217dbb;
+  transform: scale(1.05);
+}
+
+#searchbutton:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+/* Progress section */
+.progress {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 1.5rem;
+}
+
+.circle {
+  border-radius: 50%;
+  height: 130px;
+  width: 130px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  font-size: 1rem;
+  position: relative;
+  margin: 0 auto;
+  color: white;
+  background: #eee;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Easy / Medium / Hard color coding */
+.easyprogress {
+  border: 6px solid #27ae60;
+  background: conic-gradient(#27ae60 var(--progress-degree, 0%), #e0f7ec 0%);
+  color: #2c3e50;
+}
+
+.mediumprogress {
+  border: 6px solid #f39c12;
+  background: conic-gradient(#f39c12 var(--progress-degree, 0%), #fff4e0 0%);
+  color: #2c3e50;
+}
+
+.hardprogress {
+  border: 6px solid #e74c3c;
+  background: conic-gradient(#e74c3c var(--progress-degree, 0%), #fdecea 0%);
+  color: #2c3e50;
+}
+
+.circle span {
+  position: relative;
+  z-index: 2;
+  font-size: 1.2rem;
+}
+
+/* Stats Card */
+.statscard {
+  margin-top: 2rem;
+  padding: 15px;
+  border-radius: 10px;
+  background: #f7f7f7;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+  min-height: 60px;
+  color: #444;
+  font-size: 1rem;
+  text-align: left;
+}
+
+/* Responsive tweaks for smaller screens */
+@media (max-width: 600px) {
+  .container {
+    width: 95%;
+    padding: 20px;
+  }
+
+  h1.app-title {
+    font-size: 2rem;
+  }
+
+  #userinput {
+    width: 100%;
+    font-size: 1rem;
+  }
+
+  #searchbutton {
+    width: 100%;
+    padding: 0.8em;
+    font-size: 1rem;
+  }
+
+  .circle {
+    height: 110px;
+    width: 110px;
+    font-size: 0.9rem;
+  }
+
+  .progress {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .userinputcontainer {
+    flex-direction: column;
+  }
+}
